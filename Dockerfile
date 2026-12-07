@@ -7,7 +7,7 @@ COPY frontend/ ./
 RUN mkdir -p /build/backend/static/v3 && npm run build
 
 # Stage 2: Stateless Python API + static asset runtime
-FROM python:3.12-slim
+FROM python:3.15-slim
 ARG BUILD_SHA=""
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
